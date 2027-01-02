@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<!-- No <mask>: Discourse strips it from SVG uploads but keeps the reference, so the crack is two offset clip paths. -->
+<style>.t{fill:#fff}.b{stroke:#18181b}.a{stroke:var(--favicon-accent,#0369a1)}</style>
+<defs>
+<clipPath id="tile"><rect x="4" y="4" width="56" height="56" rx="12"/></clipPath>
+<clipPath id="above"><path d="M-64,10.21 L128,52.21 L120 -120 L-120 -120Z"/></clipPath>
+<clipPath id="below"><path d="M-64,13.79 L128,55.79 L120 200 L-120 200Z"/></clipPath>
+<rect id="backing" x="4" y="4" width="56" height="56" rx="12"/>
+<path id="bands" d="M-94 70L-24 -6M-79 70L-9 -6M-64 70L6 -6M-49 70L21 -6M-34 70L36 -6M-19 70L51 -6M-4 70L66 -6M11 70L81 -6M26 70L96 -6M41 70L111 -6M56 70L126 -6M71 70L141 -6M86 70L156 -6" fill="none" stroke-width="7.5" clip-path="url(#tile)"/>
+</defs>
+<g transform="translate(-2.93 -0.64)">
+<g clip-path="url(#above)"><use href="#backing" class="t"/><use href="#bands" class="b"/></g>
+<g transform="translate(5.86 1.28)"><g clip-path="url(#below)"><use href="#backing" class="t"/><use href="#bands" class="b"/><path d="M11 70L81 -6" class="a" stroke-width="7.5" clip-path="url(#tile)"/></g></g>
+</g>
+</svg>
